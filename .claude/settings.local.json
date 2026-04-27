@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:webkit.org)",
+      "WebFetch(domain:galleria-slideshow-xi.vercel.app)",
+      "WebFetch(domain:elisilk.github.io)",
+      "Bash(curl -s https://elisilk.github.io/galleria-slideshow-site/)",
+      "Bash(curl -s https://elisilk.github.io/galleria-slideshow-site/css/index.css)",
+      "Bash(curl -s https://elisilk.github.io/galleria-slideshow-site/js/home.js)",
+      "Bash(curl -s https://elisilk.github.io/galleria-slideshow-site/js/masonry.js)"
+    ]
+  }
+}

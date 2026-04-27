@@ -3,57 +3,85 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <link rel="stylesheet" href="./css/style.css">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
+  <script src="./js/vendor/masonry.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
   <title>Frontend Mentor | Galleria slideshow site</title>
 </head>
 <body>
-  Start slideshow
+  <div class="page-grid">
+    <header class="main-header">
+      <div class="logo">
+        <a href="./index.html" aria-label="Galleria — Back to Home">
+          <img src="./assets/shared/logo.svg" alt="">
+        </a>
+      </div>
+      <nav class="main-nav">
+        <button class="nav__start-slideshow tp-5" type="button" aria-expanded="false" aria-controls="slideshow-section">START SLIDESHOW</button>
+      </nav>
+    </header>
 
-  Starry Night
-  Vincent Van Gogh
+    <main>
+      <section class="front-page">
+        <ul class="gallery" role="list" aria-label="Painting gallery">
 
-  Girl with a Pearl Earring
-  Johannes Vermeer
+        </ul> 
+      </section>
 
-  Guernica
-  Pablo Picasso
 
-  Penitent Magdalene
-  Artemisia Gentileschi
-
-  The Storm on the Sea of Galilee
-  Rembrandt
-
-  The Great Wave off Kanagawa
-  Hokusai
-
-  Van Gogh Self-portrait
-  Vincent Van Gogh
-
-  The Sleeping Gypsy
-  Henri Rousseau
-
-  Lady with an Ermine
-  Leonardo da Vinci
-
-  The Night Café
-  Vincent Van Gogh
-
-  The Basket of Apples
-  Paul Cézanne
-
-  The Boy in the Red Vest
-  Paul Cézanne
-
-  Arnolfini Portrait
-  Jan van Eyck
-
-  Mona Lisa
-  Leonardo da Vinci
-
-  The Swing
-  Jean-Honoré Fragonard
+      <section id="slideshow-section" class="slideshow hidden" tabindex="-1">
+        <div class="slideshow__body">
+          <div   class="slideshow__media">
+            <div class="slideshow__media-img">
+              <picture class="gallery-image">
+                <source media="(min-width: 700px)" srcset="./assets/starry-night/hero-large.jpg">
+                <img src="./assets/starry-night/hero-small.jpg" alt="Starry Night">
+              </picture>
+            <button class="slideshow__media-btn--viewImage tp-7"><span><svg width="12" height="12" xmlns="http://www.w3.org/2000/svg"><g fill="#FFF" fill-rule="nonzero"><path d="M7.714 0l1.5 1.5-2.357 2.357 1.286 1.286L10.5 2.786l1.5 1.5V0zM3.857 6.857L1.5 9.214 0 7.714V12h4.286l-1.5-1.5 2.357-2.357zM8.143 6.857L6.857 8.143 9.214 10.5l-1.5 1.5H12V7.714l-1.5 1.5zM4.286 0H0v4.286l1.5-1.5 2.357 2.357 1.286-1.286L2.786 1.5z"/></g></svg></span>View Image</button>
+          </div>
+          <div class="slideshow__media-header">
+            <div class="slideshow__media-header-title">
+              <h1 class="slideshow__media-header-title-text card-title">Starry Night</h1>
+              <p class="slideshow__media-header-artist">Vincent van Gogh</p>
+            </div>
+            <div class="slideshow__media-header-img">
+                <img src="./assets/starry-night/artist.jpg" alt="">
+            </div>
+          </div>
+        </div>
+        <div class="slideshow__content">
+          <p class="slideshow__content-text">Although The Starry Night was painted during the day in Van Gogh's ground-floor studio, it would be inaccurate to state that the picture was painted from memory. The view has been identified as the one from his bedroom window, facing east, a view which Van Gogh painted variations of no fewer than twenty-one times, including The Starry Night. "Through the iron-barred window," he wrote to his brother, Theo, around 23 May 1889, "I can see an enclosed square of wheat ... above which, in the morning, I watch the sun rise in all its glory."</p>
+          <div class="goToSource">
+            <a href="#">GO TO SOURCE</a>
+          </div>
+        </div>
+        </div>
+        <div class="slideshow__controls">
+          <div class="controls__status-bar" role="progressbar" aria-label="Slideshow progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+          <div class="controls__nav">
+            <div class="controls__title">
+              <p class="controls__title-text">Starry Night</p>
+              <p class="controls__title-artist">Vincent van Gogh</p>
+            </div>
+            <div class="controls__buttons">
+              <button class="controls__buttons-btn controls__buttons-btn--previous" aria-label="Previous painting" type="button" data-action="previous">
+                <svg width="26" height="24" viewBox="0 0 26 24" xmlns="http://www.w3.org/2000/svg"><g stroke="#000" fill="none" fill-rule="evenodd"><path d="M24.166 1.843L3.627 12.113l20.539 10.269V1.843z" stroke-width="2"/><path fill="#D8D8D8" d="M.986.5h-1v22.775h1z"/></g></svg>
+              </button>
+              <button class="controls__buttons-btn controls__buttons-btn--next" aria-label="Next painting" type="button" data-action="next">
+                <svg width="26" height="24" viewBox="0 0 26 24" xmlns="http://www.w3.org/2000/svg"><g stroke="#000" fill="none" fill-rule="evenodd"><path d="M1.528 1.843l20.538 10.27L1.528 22.382V1.843z" stroke-width="2"/><path fill="#D8D8D8" d="M24.708.5h1v22.775h-1z"/></g></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <dialog class="slideshow__lightbox" aria-label="Full size painting view">
+          <button class="lightbox__close-btn" aria-label="Close lightbox">
+            CLOSE
+          </button>
+          <img class="lightbox__img" src="" alt="">
+        </dialog>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
